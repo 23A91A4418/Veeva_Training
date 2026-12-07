@@ -2,8 +2,12 @@
 <suite name="Suite">
     <test name="SmokeTest">
     <groups>
+        <define name="Daily">
+            <include name="Smoke"/>
+        </define>
         <run>
-            <include name= "Smoke"/>
+            <include name= "Daily"/>
+
         </run>
     </groups>
     <classes>
