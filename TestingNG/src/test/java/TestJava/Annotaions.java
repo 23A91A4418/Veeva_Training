@@ -1,8 +1,6 @@
 package TestJava;
 
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.Test;
+import org.testng.annotations.*;
 
 public class Annotaions {
     @BeforeMethod
@@ -21,4 +19,29 @@ public class Annotaions {
     public void logout(){
         System.out.println("Logout");
     }
+    @BeforeTest
+    public void BeforeTest(){
+        System.out.println("Before Test");
+    }
+    @Test
+    public void UserLogin(){
+        System.out.println("Userlogin");
+    }
+    @Test
+    public void Payment(){
+        System.out.println("Payment");
+    }
+    @AfterTest
+    public void AfterTest(){
+        System.out.println("After Test");
+    }
+    @BeforeClass
+    public void BeforeClass(){
+        System.out.println("Before Class");
+    }
+    @AfterClass
+    public void AfterClass(){
+        System.out.println("After Class");
+    }
+
 }

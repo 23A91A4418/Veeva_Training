@@ -11,7 +11,7 @@ public class GroupingDemo {
     public void addToCart(){
         System.out.println("Products added to cart");
     }
-    @Test(groups = "Smoke")
+    @Test(groups = "Sanity")
     public void search(){
         System.out.println("Search for products");
     }
