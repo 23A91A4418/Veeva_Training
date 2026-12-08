@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="MySuite">
+    <listeners>
+        <listener class-name="Listeners.TestListeners"/>
+    </listeners>
+    <test name="Testlogin">
+        <classes>
+            <class name="Listeners.TestLogin"/>
+        </classes>
+    </test>
+</suite>
