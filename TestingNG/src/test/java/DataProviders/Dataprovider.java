@@ -1,4 +1,4 @@
-package TestJava;
+package DataProviders;
 
 import junit.framework.Assert;
 import org.apache.poi.ss.usermodel.DataFormatter;
