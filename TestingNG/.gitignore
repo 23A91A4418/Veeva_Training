@@ -13,6 +13,7 @@ target/
 *.iml
 *.ipr
 Sample.txt
+copy.txt
 
 ### Eclipse ###
 .apt_generated
