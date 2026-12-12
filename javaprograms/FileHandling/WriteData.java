@@ -9,8 +9,8 @@ public class WriteData {
         Scanner sc=new Scanner(System.in);
         String s=sc.nextLine();
         try{
-            FileWriter f1=new FileWriter("Sample.txt");
-            f1.write(s);
+            FileWriter f1=new FileWriter("Sample.txt",true);
+            f1.write("\n"+s);
             f1.close();
         } catch (IOException e) {
             throw new RuntimeException(e);
