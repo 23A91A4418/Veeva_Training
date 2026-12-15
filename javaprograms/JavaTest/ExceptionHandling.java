@@ -34,5 +34,3 @@ public class ExceptionHandling{
         System.out.println(a.balance);
     }
 }
-// throw means telling compiler to throw a exception
-//throws expecting a method that will throw a exception
