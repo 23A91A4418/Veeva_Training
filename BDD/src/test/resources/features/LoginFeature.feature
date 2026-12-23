@@ -4,9 +4,15 @@ Feature: Website browser testing
     Given Chrome browser is launched
     When user opens the example website
     Then page title should be "Example Domain"
-  @smoke
-  Scenario: Test Login page with valid credentials
+   Scenario Outline: Test login with multiple credentials
     Given Open login page
-    When User enter correct username
-    And User enter correct password
-    Then User redirected to home page
+    When User enter username "<username>"
+    And User enter password "<password>"
+    And User clicked login button
+    Then "<result>" should be displayed
+
+    Examples:
+        | username       | password     | result |
+        | standard_user  | secret_sauce | success|
+        | wrong_user     | wrong-pass   | fail   |
+        |                |              | fail   |

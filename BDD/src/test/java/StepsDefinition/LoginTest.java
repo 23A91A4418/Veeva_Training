@@ -4,6 +4,7 @@ import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
+import org.junit.Assert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -16,16 +17,26 @@ public class LoginTest{
         driver.get("https://www.saucedemo.com/");
         Thread.sleep(2000);
     }
-    @When("User enter correct username")
-    public void enterUsername(){
-        driver.findElement(By.id("user-name")).sendKeys("standard_user");
+    @When("User enter username {string}")
+    public void Username(String username){
+        driver.findElement(By.id("user-name")).sendKeys(username);
     }
-    @And("User enter correct password")
-    public void enterPassword(){
-        driver.findElement(By.id("password")).sendKeys("secret_sauce");
+    @And("User enter password {string}")
+    public void password(String password){
+        driver.findElement(By.id("password")).sendKeys(password);
     }
-    @Then("User redirected to home page")
+    @And("User clicked login button")
     public void clickLogin(){
         driver.findElement(By.id("login-button")).click();
+    }
+    @Then("{string} should be displayed")
+    public void result(String result){
+        if (result.equals("success")) {
+            Assert.assertTrue(driver.getCurrentUrl().contains("inventory"));
+        } else {
+            Assert.assertTrue(
+                    driver.findElement(By.cssSelector("[data-test='error']")).isDisplayed()
+            );
+        }
     }
 }
