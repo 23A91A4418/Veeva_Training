@@ -8,8 +8,7 @@ import org.junit.runner.RunWith;
         features = "src/test/resources/features",
         glue = "StepsDefinition",
         plugin = {"pretty", "html:target/cucumber-report.html"},
-        monochrome = true,
-        tags = "@smoke"
+        monochrome = true
 )
 public class TestRunner {
 
