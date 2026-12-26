@@ -1,11 +1,9 @@
-Feature: Website browser testing
-
-  Scenario: Open example website
-    Given Chrome browser is launched
-    When user opens the example website
-    Then page title should be "Example Domain"
+Feature: Login Functionality
+Background:
+   Given Open login page
+Rule: Login functionality validation
+   @smoke
    Scenario Outline: Test login with multiple credentials
-    Given Open login page
     When User enter username "<username>"
     And User enter password "<password>"
     And User clicked login button

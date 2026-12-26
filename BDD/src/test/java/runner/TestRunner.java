@@ -6,9 +6,10 @@ import org.junit.runner.RunWith;
 @RunWith(Cucumber.class)
 @CucumberOptions(
         features = "src/test/resources/features",
-        glue = "StepsDefinition",
+        glue = {"StepsDefinition","hooks"},
         plugin = {"pretty", "html:target/cucumber-report.html"},
-        monochrome = true
+        monochrome = true,
+        tags = "@smoke"
 )
 public class TestRunner {
 
