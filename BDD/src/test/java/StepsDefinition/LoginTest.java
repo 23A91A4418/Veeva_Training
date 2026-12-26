@@ -1,5 +1,6 @@
 package StepsDefinition;
 
+import hooks.BaseHook;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -10,7 +11,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 public class LoginTest{
-    WebDriver driver=new ChromeDriver();
+    WebDriver driver= BaseHook.driver;
 
     @Given("Open login page")
     public void loginPage() throws InterruptedException{
