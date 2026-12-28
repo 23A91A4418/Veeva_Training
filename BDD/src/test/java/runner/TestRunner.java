@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
         glue = {"StepsDefinition","hooks"},
         plugin = {"pretty", "html:target/cucumber-report.html"},
         monochrome = true,
-        tags = "@smoke"
+        tags = "@positive or @negative"
 )
 public class TestRunner {
 
