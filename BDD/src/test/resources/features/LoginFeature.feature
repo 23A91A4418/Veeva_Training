@@ -44,3 +44,4 @@ Rule: Login functionality validation
         | <long_username> | secret_sauce | fail |
         | standard_user | <long_password> | fail |
         | user@#$%       | pass@#$%     | fail   |
+
