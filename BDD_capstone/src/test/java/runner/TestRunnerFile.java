@@ -12,5 +12,5 @@ import org.junit.runner.RunWith;
         monochrome = true,
         tags = "@positive"
 )
-public class TestRunner {
+public class TestRunnerFile {
 }
