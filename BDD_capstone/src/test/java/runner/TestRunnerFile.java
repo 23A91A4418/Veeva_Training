@@ -10,7 +10,7 @@ import org.junit.runner.RunWith;
         glue = {"StepDefinitions","hooks"},
         plugin = {"pretty"},
         monochrome = true,
-        tags = "@positive"
+        tags = "@PIM"
 )
 public class TestRunnerFile {
 }
